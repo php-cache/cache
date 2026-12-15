@@ -11,6 +11,6 @@
 
 namespace Cache\Adapter\Common\Tests\Fixtures;
 
-final class AutoloadedValue
+final class AutoloadedValue implements AutoloadedInterface
 {
 }
